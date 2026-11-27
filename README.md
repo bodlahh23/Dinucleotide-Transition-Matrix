@@ -184,7 +184,7 @@ This indicates that approximately 39.9% of transitions originating from adenine 
 
 ## Figure 1. Dinucleotide Transition Probability Matrix
 
-dinucleotide_transition_heatmap.png
+![Dinucleotide Transition Heatmap](dinucleotide_transition_heatmap.png)
 
 **Caption:** Heatmap showing dinucleotide transition probabilities calculated from *Saccharomyces cerevisiae* genomic DNA. Rows represent the current nucleotide and columns represent the subsequent nucleotide. Darker shades indicate higher transition probabilities. The strongest transition observed was A→A (0.399), while transitions to cytosine generally occurred at lower frequencies. The unequal distribution of probabilities suggests non-random sequence organization and nucleotide composition bias within the genome.
 
